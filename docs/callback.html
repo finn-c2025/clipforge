@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ClipForge TikTok Callback</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: #111; color: #fff; padding: 40px; }
+    code { background: #222; padding: 2px 6px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h2>Completing TikTok Sign-In...</h2>
+  <p id="msg">Redirecting back to local ClipForge at <code>http://localhost:8000/api/auth/tiktok/callback</code>...</p>
+  <script>
+    (function () {
+      var target = "http://localhost:8000/api/auth/tiktok/callback" + window.location.search;
+      window.location.replace(target);
+    })();
+  </script>
+</body>
+</html>
